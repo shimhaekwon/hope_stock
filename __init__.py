@@ -1,0 +1,1 @@
+"""Hope Stock Prediction System"""
